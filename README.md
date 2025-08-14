@@ -1,0 +1,2 @@
+This is the repo for a tictactoe program where you play against an AI that can never lose.
+The program includes an option to play against another player, you need to switch the class "player2 = minimax()" to "player2 = player()" in tictac.py
